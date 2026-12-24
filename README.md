@@ -4,14 +4,7 @@ One conversation about your software project that survives every restart, shared
 
 About 300 lines of Python, no dependency.
 
-```
- you ──► agent.py ──► Claude Code or Codex
-            │                 │
-            │   a reply, with blocks: thread, note, goal, change
-            │                 │
-            ▼◄────────────────┘
-   .agent/state.json     the log, the notes, the goals, the changes
-```
+![The parts of the harness, between you, the AI and your project](docs/architecture.svg)
 
 ## Start
 
@@ -39,6 +32,8 @@ The state is kept in `.agent/` in your project. Add that folder to your `.gitign
 - **A change waits.** It becomes a numbered card, and is applied only if the file has not changed since.
 - **A block is carried out once**, even after a crash.
 - **The heartbeat is code.** It starts a model at most four times a day.
+
+See the [architecture](docs/architecture.md) and a [use case, step by step](docs/use-case.md).
 
 ## The notebook
 
@@ -76,3 +71,7 @@ python3 -m unittest
 - Your messages and the files that a thread reads are sent to the AI tool you choose.
 - It waits for the complete reply, runs one thread at a time, and only edits files. It runs no command to repair something.
 - It is a program to learn from, not a product.
+
+## License
+
+[Apache 2.0](LICENSE)
