@@ -34,7 +34,9 @@ def page(state):
         f'Approve {n}: {escape(card["title"])}</button></form>'
         for n, card in enumerate(state["cards"], start=1)
         if card["status"] == "waiting")
-    return PAGE % (said + asks)
+    work = "".join(f"<p>At work: {escape(title)}</p>"
+                   for title in agent.at_work(state))
+    return PAGE % (said + work + asks)
 
 
 def start(do, what):

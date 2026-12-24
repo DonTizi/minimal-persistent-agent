@@ -1,53 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 610" width="1000" height="610" role="img" aria-label="You approve, and the harness writes to your project: this is the only path that does. You say something, and a turn exchanges text with Claude Code or Codex. A turn or a missed goal starts a thread, which has the AI read the project. Cron calls the heartbeat. Every part records in the state file." font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 790" width="1000" height="790" role="img" aria-label="You talk to the conversation, which answers one turn at a time and stays free. It starts up to three threads that work at the same time, each with its own process and AI session, and that only read your project. Their reports return to the state. Only your approval writes to the project. The heartbeat checks goals with code. The state file holds the log, sessions, threads, changes, notes and goals." font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
 <defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.8 9 5 0 9.2z" fill="#17181b"/></marker><marker id="o" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.8 9 5 0 9.2z" fill="#ff7a35"/></marker></defs>
-<rect width="1000" height="610" rx="14" fill="#fbfaf7"/>
-<rect x="255" y="30" width="430" height="550" rx="18" fill="#f1eee7"/>
-<text x="470" y="57" font-size="13" fill="#6b6a66" text-anchor="middle">agent.py, the harness</text>
-<rect x="30" y="75" width="130" height="190" rx="12" fill="#fff" stroke="#d9d6ce"/>
-<text x="95.0" y="156.0" font-size="15" fill="#17181b" text-anchor="middle" font-weight="600">You</text>
-<text x="95.0" y="176.0" font-size="13" fill="#6b6a66" text-anchor="middle">on the terminal</text>
-<text x="95.0" y="194.0" font-size="13" fill="#6b6a66" text-anchor="middle">or the phone</text>
-<rect x="30" y="415" width="130" height="70" rx="12" fill="#fff" stroke="#d9d6ce"/>
-<text x="95.0" y="455.0" font-size="15" fill="#17181b" text-anchor="middle" font-weight="600">cron</text>
-<rect x="300" y="75" width="340" height="76" rx="12" fill="#ff7a35" stroke="#ff7a35"/>
-<text x="470.0" y="108.5" font-size="15" fill="#17181b" text-anchor="middle" font-weight="600">Approve</text>
-<text x="470.0" y="128.5" font-size="13" fill="#17181b" text-anchor="middle">the only part that writes to your project</text>
-<rect x="300" y="189" width="340" height="76" rx="12" fill="#fff" stroke="#d9d6ce"/>
-<text x="470.0" y="222.5" font-size="15" fill="#17181b" text-anchor="middle" font-weight="600">Turn</text>
-<text x="470.0" y="242.5" font-size="13" fill="#6b6a66" text-anchor="middle">sends what is new, carries out each block once</text>
-<rect x="300" y="303" width="340" height="76" rx="12" fill="#fff" stroke="#d9d6ce"/>
-<text x="470.0" y="336.5" font-size="15" fill="#17181b" text-anchor="middle" font-weight="600">Thread</text>
-<text x="470.0" y="356.5" font-size="13" fill="#6b6a66" text-anchor="middle">a session of its own, which only reads</text>
-<rect x="300" y="412" width="340" height="76" rx="12" fill="#fff" stroke="#d9d6ce"/>
-<text x="470.0" y="445.5" font-size="15" fill="#17181b" text-anchor="middle" font-weight="600">Heartbeat</text>
-<text x="470.0" y="465.5" font-size="13" fill="#6b6a66" text-anchor="middle">checks the goals with code</text>
-<rect x="300" y="516" width="340" height="46" rx="12" fill="#17181b"/>
-<text x="470" y="536" font-size="14" fill="#fff" text-anchor="middle" font-weight="600">.agent/state.json</text>
-<text x="470" y="553" font-size="12" fill="#c9c6bf" text-anchor="middle">log, notes, goals, changes, sessions</text>
-<rect x="825" y="75" width="145" height="76" rx="12" fill="#fff" stroke="#d9d6ce"/>
-<text x="897.5" y="118.0" font-size="15" fill="#17181b" text-anchor="middle" font-weight="600">Your project</text>
-<rect x="825" y="189" width="145" height="190" rx="12" fill="#fff" stroke="#d9d6ce"/>
-<text x="897.5" y="260.5" font-size="15" fill="#17181b" text-anchor="middle" font-weight="600">The AI</text>
-<text x="897.5" y="280.5" font-size="13" fill="#6b6a66" text-anchor="middle">Claude Code</text>
-<text x="897.5" y="298.5" font-size="13" fill="#6b6a66" text-anchor="middle">or Codex,</text>
-<text x="897.5" y="316.5" font-size="13" fill="#6b6a66" text-anchor="middle">replaceable</text>
-<path d="M160 113H298" fill="none" stroke="#ff7a35" stroke-width="3" marker-end="url(#o)"/>
-<rect x="176.5" y="103" width="61" height="20" rx="6" fill="#fbfaf7"/><text x="207" y="117.5" font-size="13" fill="#17181b" text-anchor="middle">approve</text>
-<path d="M640 113H823" fill="none" stroke="#ff7a35" stroke-width="3" marker-end="url(#o)"/>
-<rect x="728.0" y="103" width="54" height="20" rx="6" fill="#fbfaf7"/><text x="755" y="117.5" font-size="13" fill="#17181b" text-anchor="middle">writes</text>
-<path d="M160 227H298" fill="none" stroke="#17181b" stroke-width="1.5" marker-end="url(#a)"/>
-<rect x="190.5" y="217" width="33" height="20" rx="6" fill="#fbfaf7"/><text x="207" y="231.5" font-size="13" fill="#17181b" text-anchor="middle">say</text>
-<path d="M642 227H823" fill="none" stroke="#17181b" stroke-width="1.5" marker-start="url(#a)" marker-end="url(#a)"/>
-<rect x="735.0" y="217" width="40" height="20" rx="6" fill="#fbfaf7"/><text x="755" y="231.5" font-size="13" fill="#17181b" text-anchor="middle">text</text>
-<path d="M642 341H823" fill="none" stroke="#17181b" stroke-width="1.5" marker-start="url(#a)" marker-end="url(#a)"/>
-<rect x="735.0" y="331" width="40" height="20" rx="6" fill="#fbfaf7"/><text x="755" y="345.5" font-size="13" fill="#17181b" text-anchor="middle">text</text>
-<path d="M160 450H298" fill="none" stroke="#17181b" stroke-width="1.5" marker-end="url(#a)"/>
-<rect x="187.0" y="440" width="40" height="20" rx="6" fill="#fbfaf7"/><text x="207" y="454.5" font-size="13" fill="#17181b" text-anchor="middle">beat</text>
-<path d="M470 265V301" fill="none" stroke="#17181b" stroke-width="1.5" marker-end="url(#a)"/>
-<rect x="492.0" y="274" width="96" height="20" rx="6" fill="#f1eee7"/><text x="540" y="288.5" font-size="13" fill="#17181b" text-anchor="middle">thread block</text>
-<path d="M470 412V381" fill="none" stroke="#17181b" stroke-width="1.5" marker-end="url(#a)"/>
-<rect x="489.5" y="386" width="89" height="20" rx="6" fill="#f1eee7"/><text x="534" y="400.5" font-size="13" fill="#17181b" text-anchor="middle">goal missed</text>
-<path d="M897 189V153" fill="none" stroke="#17181b" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#a)"/>
-<rect x="911.5" y="161" width="47" height="20" rx="6" fill="#fbfaf7"/><text x="935" y="175.5" font-size="13" fill="#17181b" text-anchor="middle">reads</text>
-<text x="470" y="506" font-size="12" fill="#6b6a66" text-anchor="middle">every part records what it does</text>
+<rect width="1000" height="790" rx="14" fill="#fbfaf7"/>
+<rect x="222" y="26" width="526" height="740" rx="18" fill="#f1eee7"/>
+<text x="485" y="52" font-size="13" fill="#6b6a66" text-anchor="middle">agent.py, the harness</text>
+<rect x="24" y="70" width="128" height="186" rx="12" fill="#fff" stroke="#d9d6ce"/>
+<text x="88.0" y="149.0" font-size="15" fill="#17181b" text-anchor="middle" font-weight="600">You</text>
+<text x="88.0" y="169.0" font-size="13" fill="#6b6a66" text-anchor="middle">on the terminal</text>
+<text x="88.0" y="187.0" font-size="13" fill="#6b6a66" text-anchor="middle">or the phone</text>
+<rect x="24" y="436" width="128" height="66" rx="12" fill="#fff" stroke="#d9d6ce"/>
+<text x="88.0" y="474.0" font-size="15" fill="#17181b" text-anchor="middle" font-weight="600">cron</text>
+<rect x="248" y="70" width="474" height="66" rx="12" fill="#ff7a35" stroke="#ff7a35"/>
+<text x="485.0" y="98.5" font-size="15" fill="#17181b" text-anchor="middle" font-weight="600">Approve</text>
+<text x="485.0" y="118.5" font-size="13" fill="#17181b" text-anchor="middle">the only part that writes to your project</text>
+<rect x="248" y="190" width="474" height="66" rx="12" fill="#fff" stroke="#d9d6ce"/>
+<text x="485.0" y="218.5" font-size="15" fill="#17181b" text-anchor="middle" font-weight="600">Conversation</text>
+<text x="485.0" y="238.5" font-size="13" fill="#6b6a66" text-anchor="middle">one turn at a time, never waits for the threads</text>
+<rect x="248" y="314" width="150" height="66" rx="12" fill="#fff" stroke="#d9d6ce"/>
+<text x="323.0" y="342.5" font-size="15" fill="#17181b" text-anchor="middle" font-weight="600">Thread 1</text>
+<text x="323.0" y="362.5" font-size="13" fill="#6b6a66" text-anchor="middle">only reads</text>
+<path d="M323 256V312" fill="none" stroke="#17181b" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="410" y="314" width="150" height="66" rx="12" fill="#fff" stroke="#d9d6ce"/>
+<text x="485.0" y="342.5" font-size="15" fill="#17181b" text-anchor="middle" font-weight="600">Thread 2</text>
+<text x="485.0" y="362.5" font-size="13" fill="#6b6a66" text-anchor="middle">only reads</text>
+<path d="M485 256V312" fill="none" stroke="#17181b" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="572" y="314" width="150" height="66" rx="12" fill="#fff" stroke="#d9d6ce"/>
+<text x="647.0" y="342.5" font-size="15" fill="#17181b" text-anchor="middle" font-weight="600">Thread 3</text>
+<text x="647.0" y="362.5" font-size="13" fill="#6b6a66" text-anchor="middle">only reads</text>
+<path d="M647 256V312" fill="none" stroke="#17181b" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="342.0" y="275" width="124" height="20" rx="6" fill="#f1eee7"/><text x="404" y="289.5" font-size="13" fill="#17181b" text-anchor="middle">at the same time</text>
+<rect x="511.0" y="275" width="110" height="20" rx="6" fill="#f1eee7"/><text x="566" y="289.5" font-size="13" fill="#6b6a66" text-anchor="middle">a fourth waits</text>
+<rect x="248" y="436" width="474" height="66" rx="12" fill="#fff" stroke="#d9d6ce"/>
+<text x="485.0" y="464.5" font-size="15" fill="#17181b" text-anchor="middle" font-weight="600">Heartbeat</text>
+<text x="485.0" y="484.5" font-size="13" fill="#6b6a66" text-anchor="middle">checks the goals with code, a model only if one is missed</text>
+<path d="M485 436V382" fill="none" stroke="#17181b" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="496.5" y="399" width="89" height="20" rx="6" fill="#f1eee7"/><text x="541" y="413.5" font-size="13" fill="#17181b" text-anchor="middle">goal missed</text>
+<rect x="848" y="70" width="128" height="66" rx="12" fill="#fff" stroke="#d9d6ce"/>
+<text x="912.0" y="108.0" font-size="15" fill="#17181b" text-anchor="middle" font-weight="600">Your project</text>
+<rect x="848" y="190" width="128" height="190" rx="12" fill="#fff" stroke="#d9d6ce"/>
+<text x="912.0" y="252.0" font-size="15" fill="#17181b" text-anchor="middle" font-weight="600">The AI</text>
+<text x="912.0" y="272.0" font-size="13" fill="#6b6a66" text-anchor="middle">Claude Code</text>
+<text x="912.0" y="290.0" font-size="13" fill="#6b6a66" text-anchor="middle">or Codex,</text>
+<text x="912.0" y="308.0" font-size="13" fill="#6b6a66" text-anchor="middle">a session for</text>
+<text x="912.0" y="326.0" font-size="13" fill="#6b6a66" text-anchor="middle">each part</text>
+<path d="M152 103H246" fill="none" stroke="#ff7a35" stroke-width="3" marker-end="url(#o)"/>
+<rect x="155.5" y="93" width="61" height="20" rx="6" fill="#fbfaf7"/><text x="186" y="107.5" font-size="13" fill="#17181b" text-anchor="middle">approve</text>
+<path d="M722 103H846" fill="none" stroke="#ff7a35" stroke-width="3" marker-end="url(#o)"/>
+<rect x="771.0" y="93" width="54" height="20" rx="6" fill="#fbfaf7"/><text x="798" y="107.5" font-size="13" fill="#17181b" text-anchor="middle">writes</text>
+<path d="M152 223H246" fill="none" stroke="#17181b" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="169.5" y="213" width="33" height="20" rx="6" fill="#fbfaf7"/><text x="186" y="227.5" font-size="13" fill="#17181b" text-anchor="middle">say</text>
+<path d="M724 223H846" fill="none" stroke="#17181b" stroke-width="1.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<rect x="778.0" y="213" width="40" height="20" rx="6" fill="#fbfaf7"/><text x="798" y="227.5" font-size="13" fill="#17181b" text-anchor="middle">text</text>
+<path d="M724 347H846" fill="none" stroke="#17181b" stroke-width="1.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<rect x="778.0" y="337" width="40" height="20" rx="6" fill="#fbfaf7"/><text x="798" y="351.5" font-size="13" fill="#17181b" text-anchor="middle">text</text>
+<path d="M152 469H246" fill="none" stroke="#17181b" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="166.0" y="459" width="40" height="20" rx="6" fill="#fbfaf7"/><text x="186" y="473.5" font-size="13" fill="#17181b" text-anchor="middle">beat</text>
+<path d="M912 190V138" fill="none" stroke="#17181b" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#a)"/>
+<rect x="920.5" y="154" width="47" height="20" rx="6" fill="#fbfaf7"/><text x="944" y="168.5" font-size="13" fill="#17181b" text-anchor="middle">reads</text>
+<path d="M485 502V546" fill="none" stroke="#17181b" stroke-width="1.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<rect x="493.0" y="514" width="222" height="20" rx="6" fill="#f1eee7"/><text x="604" y="528.5" font-size="13" fill="#6b6a66" text-anchor="middle">each part reads and updates it</text>
+<rect x="248" y="548" width="474" height="196" rx="14" fill="#17181b"/>
+<text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="268" y="576" font-size="14" fill="#fff" text-anchor="start" font-weight="600">.agent/state.json</text>
+<text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="268" y="602" font-size="13" fill="#ffb48a" text-anchor="start">log</text>
+<text x="360" y="602" font-size="13" fill="#dedbd3" text-anchor="start">all that was said, and every report</text>
+<text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="268" y="625" font-size="13" fill="#ffb48a" text-anchor="start">threads</text>
+<text x="360" y="625" font-size="13" fill="#dedbd3" text-anchor="start">waiting, running, done or cut</text>
+<text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="268" y="648" font-size="13" fill="#ffb48a" text-anchor="start">cards</text>
+<text x="360" y="648" font-size="13" fill="#dedbd3" text-anchor="start">changes: waiting or applied</text>
+<text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="268" y="671" font-size="13" fill="#ffb48a" text-anchor="start">notes</text>
+<text x="360" y="671" font-size="13" fill="#dedbd3" text-anchor="start">what the owner wants remembered</text>
+<text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="268" y="694" font-size="13" fill="#ffb48a" text-anchor="start">goals</text>
+<text x="360" y="694" font-size="13" fill="#dedbd3" text-anchor="start">active, held or failed</text>
+<text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" x="268" y="717" font-size="13" fill="#ffb48a" text-anchor="start">sessions</text>
+<text x="360" y="717" font-size="13" fill="#dedbd3" text-anchor="start">what each AI has already read</text>
 </svg>

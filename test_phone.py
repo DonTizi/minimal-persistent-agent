@@ -48,7 +48,9 @@ class Page(unittest.TestCase):
     def test_only_what_waits_has_a_button_and_a_text_stays_a_text(self):
         card = {"title": "<b>", "status": "waiting"}
         page = phone.page({"log": [{"who": "claude", "text": "<script>"}],
-                           "cards": [card | {"status": "applied"}, card]})
+                           "cards": [card | {"status": "applied"}, card],
+                           "threads": [{"title": "Look", "status": "running"}]})
+        self.assertIn("At work: Look", page)
         self.assertNotIn("<script>", page)
         self.assertNotIn("Approve 1", page)
         self.assertIn("Approve 2: &lt;b&gt;", page)
